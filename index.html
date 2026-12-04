@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f2ed">
+    <meta
+      name="description"
+      content="A clean, industrial-modern website starter for your small business."
+    >
+    <title>Your Business Name Here — Built around good work</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Your Business Name Here, home">
+        <span class="wordmark-mark" aria-hidden="true">YB</span>
+        <span class="wordmark-name">Your Business<br>Name Here</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-icon" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#services">What we do</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+          </svg>
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"></path>
+          </svg>
+          <span class="theme-toggle-label">Dark mode</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Independent business · [Your location]</p>
+          <h1 id="hero-title">Good work.<br><span>Made to matter.</span></h1>
+          <p class="hero-intro">
+            [A clear, one-sentence description of what your business does and who you help.]
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">
+              Let’s talk
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"></path></svg>
+            </a>
+            <a class="text-link" href="#services">Explore what we do <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-note">A starting point for your next chapter.</p>
+        </div>
+
+        <div class="hero-art" role="img" aria-label="Abstract geometric illustration of a crafted, layered form">
+          <div class="art-grid"></div>
+          <div class="art-index"><span>FIG. 01</span><span>THE WORK</span></div>
+          <svg class="artwork" viewBox="0 0 600 560" aria-hidden="true">
+            <defs>
+              <linearGradient id="slab" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#f8ad39"></stop>
+                <stop offset="1" stop-color="#e26c23"></stop>
+              </linearGradient>
+              <linearGradient id="shadow" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#293432"></stop>
+                <stop offset="1" stop-color="#182321"></stop>
+              </linearGradient>
+              <pattern id="grain" width="8" height="8" patternUnits="userSpaceOnUse">
+                <circle cx="1" cy="1" r=".7" fill="currentColor" opacity=".14"></circle>
+              </pattern>
+            </defs>
+            <path class="art-shadow" d="m93 194 252-111 172 95-8 258-248 110-177-94 9-258Z"></path>
+            <path class="art-side" d="m84 185 177 95 248-110-1 48-247 112-178-96 1-49Z"></path>
+            <path class="art-side art-side-dark" d="m261 280 247-110 9 258-248 110-8-258Z"></path>
+            <path class="art-top" d="m84 185 252-111 172 96-247 110-177-95Z"></path>
+            <path class="art-top-grain" d="m84 185 252-111 172 96-247 110-177-95Z"></path>
+            <path class="art-cutout" d="m176 183 161-71 89 49-160 72-90-50Z"></path>
+            <path class="art-cutout-line" d="m266 233 1 50m160-122-1 50"></path>
+            <circle class="art-ring" cx="439" cy="113" r="40"></circle>
+            <path class="art-ring-line" d="M439 57v112M383 113h112"></path>
+          </svg>
+          <div class="art-caption"><span>01 — 03</span><span>Built with intention</span></div>
+          <span class="art-cross art-cross-one" aria-hidden="true">+</span>
+          <span class="art-cross art-cross-two" aria-hidden="true">+</span>
+        </div>
+        <div class="hero-scroll" aria-hidden="true"><span></span> Scroll to explore</div>
+      </section>
+
+      <section class="intro-band" aria-label="Business introduction">
+        <div class="section-shell intro-inner">
+          <p class="eyebrow">The short version</p>
+          <p class="intro-statement">
+            We bring <span>[your specialty]</span> and a thoughtful approach together to make
+            <span>[the result your customers want]</span>.
+          </p>
+          <span class="intro-number" aria-hidden="true">01 / 04</span>
+        </div>
+      </section>
+
+      <section class="services section-shell section-pad" id="services" aria-labelledby="services-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">What we do</p>
+            <h2 id="services-title">A good place<br>to get started.</h2>
+          </div>
+          <p class="section-description">
+            Use this space to make your offer easy to understand. Lead with the work you do best.
+          </p>
+        </div>
+        <div class="service-list">
+          <article class="service-item">
+            <span class="service-index">01</span>
+            <div class="service-content">
+              <h3>[Your primary service or product]</h3>
+              <p>[Explain what it is, who it is for, and the difference it makes.]</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-item">
+            <span class="service-index">02</span>
+            <div class="service-content">
+              <h3>[Another way you help]</h3>
+              <p>[Add a useful detail that helps a potential customer picture the experience.]</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-item">
+            <span class="service-index">03</span>
+            <div class="service-content">
+              <h3>[A specialty or signature offer]</h3>
+              <p>[Share what makes this offer distinct, or replace this card with a better fit.]</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="about section-shell section-pad" id="about" aria-labelledby="about-title">
+        <div class="about-marker">
+          <span class="eyebrow">A little about us</span>
+          <span class="about-coordinate">[YOUR TOWN]<br>[YOUR REGION]</span>
+        </div>
+        <div class="about-content">
+          <h2 id="about-title">Small business.<br><span>Considered work.</span></h2>
+          <p>
+            [Introduce yourself or your team. Share why you started, what you believe in, and
+            what customers can expect when they work with you.]
+          </p>
+          <a class="text-link" href="#contact">Get to know us <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="about-stamp" aria-hidden="true">
+          <svg viewBox="0 0 140 140">
+            <circle cx="70" cy="70" r="63"></circle>
+            <circle cx="70" cy="70" r="52"></circle>
+            <path d="M43 75h54M70 48v54"></path>
+            <text x="70" y="24" text-anchor="middle">YOUR BUSINESS · EST. YEAR</text>
+            <text x="70" y="126" text-anchor="middle">PLACE OF ORIGIN · LOCAL</text>
+          </svg>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="section-shell contact-inner">
+          <div class="contact-topline"><span class="eyebrow">Have a project in mind?</span><span>04 — LET’S BEGIN</span></div>
+          <h2 id="contact-title">Let’s make<br><span>something good.</span></h2>
+          <div class="contact-bottom">
+            <p>[Invite your customers to reach out. Tell them what happens next.]</p>
+            <div class="contact-details">
+              <span class="eyebrow">Reach us at</span>
+              <span class="contact-email">[your-email@example.com]</span>
+              <span>[Your phone number] · [Your location]</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="wordmark footer-wordmark" href="#top" aria-label="Your Business Name Here, back to top">
+        <span class="wordmark-mark" aria-hidden="true">YB</span>
+        <span class="wordmark-name">Your Business<br>Name Here</span>
+      </a>
+      <p>Made with care in [your location].</p>
+      <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      <span class="footer-copyright">© <span id="current-year"></span> Your Business Name Here</span>
+    </footer>
+  </body>
+</html>
